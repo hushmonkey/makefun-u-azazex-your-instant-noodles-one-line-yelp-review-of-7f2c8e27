@@ -1,6 +1,7 @@
 import os
 
 ENTRY = "★☆☆☆☆ I went in the mug at 2:13 a.m., third packet this week, 9 a.m. exam unopened — you didn't buy dinner, you bought a witness."
+assert 1 <= len(ENTRY) <= 199 and ENTRY.strip()
 
 
 def main():
